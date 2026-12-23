@@ -1,0 +1,12 @@
+# Versions as used on Kaggle notebooks (GPU) in late 2026. Pin exact versions with `pip freeze` in your own run.
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python-headless
+pillow
+matplotlib
+openpyxl
+tensorflow==2.21.0
+torch
+open_clip_torch
