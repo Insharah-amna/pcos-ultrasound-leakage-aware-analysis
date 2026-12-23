@@ -1,3 +1,22 @@
+# data and large intermediate files must NOT be committed
+*.npy
+*.npz
+*.zip
+*.rar
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# allow small result plots that contain no dataset images
+!results/F_E2_threshold.png
+!results/F_calibration_dca.png
+!results/F_E10_external_roc.png
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
