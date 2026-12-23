@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+authors:
+  - family-names: "Shakir"
+    given-names: "Insharah Amna"
+title: "Leakage-aware and shortcut-aware analysis of PCOS ultrasound classifiers"
+version: 1.0.0
+date-released: 2026-12-23
+url: "https://github.com/Insharah-amna/pcos-ultrasound-leakage-aware-analysis"
+license: MIT
